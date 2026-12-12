@@ -1,0 +1,20 @@
+name: Build ClickMetrics Android
+
+on:
+  push:
+    branches: ["**"]
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Build Android64
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build Geode Mod
+        uses: geode-sdk/build-geode-mod-docker@v1
+        with:
+          target: android64
+          upload: true
+          
