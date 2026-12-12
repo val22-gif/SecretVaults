@@ -9,7 +9,7 @@
 	"id": "$BenyaXD",
 	"name": "$ClickMetrics",
 	"version": "$1.0.0",
-	"developer": "$BenyaXD",
+	"developer": "$benyaxd",
 	"description": "$Hi my mod :D",
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
